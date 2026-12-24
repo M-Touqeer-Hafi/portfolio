@@ -1,0 +1,15 @@
+M. TOUQEER
+Junior Frontend Developer
+Pakistan
+
+PROFILE
+Aspiring frontend developer passionate about modern, responsive, and visually engaging digital experiences.
+
+SKILLS
+HTML5, CSS3, JavaScript, Responsive Web Design, UI/UX Fundamentals, Git & GitHub, Bootstrap, Basic AI Tools
+
+EXPERIENCE
+1+ years of learning and practical project experience.
+
+NOTE
+This is a placeholder CV. Replace this file with the final CV when available.
